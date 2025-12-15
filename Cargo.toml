@@ -1,0 +1,23 @@
+[package]
+name = "enigma-identity"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Enigma Identity: identité locale + bundle X3DH + dérivation secret partagé"
+repository = "https://example.invalid/enigma-identity"
+
+[dependencies]
+rand = "0.8"
+uuid = { version = "1", features = ["v4", "serde"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "1"
+zeroize = { version = "1", features = ["derive"] }
+
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+hkdf = "0.12"
+sha2 = "0.10"
+serde-big-array = "0.5"
+
+[dev-dependencies]
+hex = "0.4"
