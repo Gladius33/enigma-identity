@@ -3,8 +3,9 @@ name = "enigma-identity"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-description = "Enigma Identity: identité locale + bundle X3DH + dérivation secret partagé"
-repository = "https://example.invalid/enigma-identity"
+description = "Enigma Identity: local identity + X3DH bundle + shared secret derivation"
+repository = "https://github.com/Gladius33/enigma-identity"
+authors = ["Sébastien TOUILLEUX (Gladius33)"]
 
 [dependencies]
 rand = "0.8"
